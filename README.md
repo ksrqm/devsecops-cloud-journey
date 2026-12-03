@@ -33,5 +33,5 @@ Each directory contains self-contained lab files, architecture notes, and a dedi
 
 | Week | Focus Area | Key Deliverable / Milestone |
 | :--- | :--- | :--- |
-| **Week 01** | Repository setup & Docker basics | Initialized monorepo structure and containerized first Python service |
+| **03.12.2026** | Repository setup & Docker basics | Initialized monorepo structure and containerized first Python service |
 | **Week 02** | *Upcoming* | *Multi-stage builds & container hardening* |
