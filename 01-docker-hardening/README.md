@@ -2,10 +2,6 @@
 
 Introduction to Docker, containerization, image building, and container security. This module starts from core fundamentals and gradually progresses toward building, optimizing, and hardening production-grade containerized applications.
 
-**Status:** In Progress  
-**Difficulty:** Beginner  
-**Focus:** DevOps / DevSecOps Foundations
-
 ---
 
 ## 1. Learning Roadmap
