@@ -12,7 +12,7 @@ The goal is to develop practical skills through building, breaking, securing, an
 
 ## Background & Technology Stack
 
-### Current Foundations
+### Foundations before the journey
 - **Operating Systems:** Linux administration, Bash scripting
 - **Programming & Automation:** Python
 - **Networking:** TCP/IP, network fundamentals, Wireshark, Nmap
@@ -54,15 +54,12 @@ Every module includes practical labs, implementation notes, configuration files,
 | **05** | [05-kubernetes-helm](./05-kubernetes-helm) | Kubernetes architecture, deployments, Helm charts, Ingress, RBAC, NetworkPolicies | Planned |
 | **06** | [06-observability-secops](./06-observability-secops) | Prometheus, Grafana, centralized logging, alerting, SIEM fundamentals | Planned |
 
-### Additional Documentation
-
-- [TROUBLESHOOTING.md](./TROUBLESHOOTING.md) – A technical log of configuration issues, debugging processes, root causes, and implemented fixes.
-
 ---
 
 ## Engineering Log
 
 A chronological record of development progress, practical milestones, and completed implementations.
+***Detailed record of work is stored in each modules ReadME.md***
 
 | Date / Week | Focus Area | Key Deliverable / Milestone |
 | :--- | :--- | :--- |
