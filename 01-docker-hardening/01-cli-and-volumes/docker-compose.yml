@@ -1,0 +1,11 @@
+services:
+  ubuntu-lab:
+    build: .
+    container_name: ubuntu-volume-lab
+    stdin_open: true # odpowiednik flagi -i
+    tty: true        # odpowiednik flagi -t
+    volumes:
+      - my-volume:/my-data
+
+volumes:
+  my-volume:
