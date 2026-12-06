@@ -8,12 +8,7 @@ Introduction to Docker, containerization, image building, and container security
 
 - [x] **Docker Fundamentals** – Understand containerization vs. virtualization, images, containers, Docker Engine, and container lifecycle.
 - [x] **Docker CLI** – Manage images, containers, logs, resource usage, and execute commands inside running containers.
-- [ ] **Dockerfile** – Build custom application images and master core instructions (`FROM`, `WORKDIR`, `COPY`, `RUN`, `ENV`, `EXPOSE`, `CMD`, `ENTRYPOINT`).
-- [ ] **Volumes & Networking** – Configure port mapping, persistent storage (volumes & bind mounts), bridge networks, and inter-container communication.
-- [ ] **Docker Compose** – Orchestrate a multi-container stack (Python API + PostgreSQL database) with healthchecks and environment variables.
-- [ ] **Image Optimization** – Use lightweight base images (`slim` / `alpine`), `.dockerignore`, layer caching, and multi-stage builds to minimize image footprint.
-- [ ] **Container Hardening** – Enforce non-root users, read-only root filesystems, dropped Linux capabilities (`cap_drop`), and restricted privilege escalation.
-- [ ] **Vulnerability Scanning** – Scan images using **Trivy**, analyze CVE reports, and remediate high/critical vulnerabilities.
+- [x] **Volumes** - Manage volumes and use them.
 
 ---
 
@@ -25,6 +20,8 @@ A chronological record of concepts learned, labs built, and issues resolved.
 | :--- | :--- | :--- |
 | **03.12.2026** | Module Setup & Learning Plan | Created `01-docker-hardening` directory structure and defined the Docker learning roadmap. |
 | **05.12.2026** | Docker Fundamentals & CLI | Containerization concepts, image lifecycle, and running basic containers via CLI. |
+| **06.12.2026** | Volumes | create and use volumes in different containers and manage them.
+
 
 ---
 
